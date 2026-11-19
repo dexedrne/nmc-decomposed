@@ -1,0 +1,37 @@
+{
+  "nmc_commit": "79a23a6d05b79553cac901345a6fe4ace1a60918",
+  "manifest_sha256": "c65690316f5164ddafedbdeddbf9017e7d9afd6adec2b0ea2b162f6bdc44619b",
+  "inventory_sha256": "43c9acaa3a0141a45d016119be5775c873a0e16f7539a88a46bfa00626c8eb61",
+  "openkh": "41ac7b5fc542e92aa56b6b9b89973360877a5d96",
+  "packages": {
+    "kh2_first.bin": {
+      "sha256": "dd3e9c0785d75fc8280ed7538b6af82573a11bdc12508dc69747ec6c07d5be8b",
+      "records": 1116
+    },
+    "kh2_second.bin": {
+      "sha256": "5c0415590bd35a6a4f381565df18640c58cab4325ebbc024295fd43fd5609988",
+      "records": 8995
+    },
+    "kh2_third.bin": {
+      "sha256": "fd46a4a2f8a8f77e4ae64b074718b1ff7091f9541dd7bb5dd16a80c4d8b1cf86",
+      "records": 8995
+    },
+    "kh2_fourth.bin": {
+      "sha256": "ec53cd08d4decbd42a310c39940f6f33da7eb0efb69877c027db7d4c36c52816",
+      "records": 8995
+    },
+    "kh2_fifth.bin": {
+      "sha256": "0743caf2163defe96fa4f003f9f6e00398dea44568b0ee6e06e8cff533745d6f",
+      "records": 8995
+    },
+    "kh2_sixth.bin": {
+      "sha256": "d89ba8d8340fe937010b957ac4cb3f795ff52977fe51c28f360a4784ab908134",
+      "records": 8980
+    },
+    "src.tsv": {
+      "sha256": "b88b25308828a5cae9f4acecd7b3ee9fa3b6e3e9ff13a34894cf4f170c3b4bcf",
+      "paths": 90400
+    }
+  },
+  "baseline_sha256": "b3883273fc305b5b5ee41fc1effbb78a46cac8033f6d00875ad4cfe2e0f32b9d"
+}

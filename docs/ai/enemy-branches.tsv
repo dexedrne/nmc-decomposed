@@ -1,0 +1,172 @@
+routine_group	branch_pc	routine_pc	entry_kind	action	compare_slot	jump_if	jump_pc	match_pc	other_pc	other_arm	matching_arm
+tt01	37	31	subroutine		2	!=	44	39	44	Return without applying the package	Apply player parameter package 7
+B_CA020	2775	2767	callback	idle	3	==	2790	2790	2777	Run ordinary idle motion and wait	Return early from idle
+B_CA020	3057	3049	callback	idle_time	3	==	3071	3071	3059	Range 15–45	Fixed 2
+B_CA030	2878	2870	callback	idle	3	==	2893	2893	2880	Run ordinary idle motion and wait	Return early from idle
+B_CA030	3160	3152	callback	idle_time	3	==	3174	3174	3162	Range 15–45	Fixed 2
+B_CA040	4396	4388	callback	idle_time	3	==	4410	4410	4398	Range 15–45	Fixed 2
+F_PO030	2462	2454	callback	idle_time	3	==	2476	2476	2464	Range 15–45	Fixed 2
+F_PO080	2509	2501	callback	idle_time	3	==	2523	2523	2511	Range 15–45	Fixed 2
+F_PO080	4533	4508	callback	btl_attack	3	==	4543	4543	4535	Queue footwork	Queue atk_rush
+F_PO090_DOG	2613	2605	callback	idle_time	3	==	2627	2627	2615	Range 15–45	Fixed 2
+F_PO660	2010	2002	callback	idle	3	==	2025	2025	2012	Run ordinary idle motion and wait	Return early from idle
+F_PO680	5619	5611	callback	idle	3	==	5633	5633	5621	Range 15–60	Fixed 2
+F_PO680	7608	7537	callback	btl_normal	3	==	7618	7618	7610	Queue footwork	Skip footwork
+F_PO690	5497	5480	callback	move_roll_b	3	==	5511	5511	5499	Range 30–80	Range 10–25
+M_BB010_AX	3556	3548	callback	idle	3	==	3571	3571	3558	Run ordinary idle motion and wait	Return early from idle
+M_BB010_AX	4137	4129	callback	idle_time	3	==	4151	4151	4139	Range 30–60	Fixed 2
+M_BB010_AX	6026	5974	callback	btl_attack	3	==	6069	6069	6028	Start back_step, queue atk_tomahork and check the attack counter	Start footwork and queue atk_combo_srash
+M_BB010_AX	6148	6096	callback	btl_short	3	==	6158	6158	6150	Choose atk_tomahork	Choose footwork followed by atk_combo_srash
+M_BB010_AX	6374	6312	callback	rvg_short	3	==	6384	6384	6376	Choose atk_tomahork	Choose footwork followed by atk_combo_srash
+M_BB010_SWORD	2298	2290	callback	idle	3	==	2313	2313	2300	Run ordinary idle motion and wait	Return early from idle
+M_BB010_SWORD	2879	2871	callback	idle_time	3	==	2893	2893	2881	Range 30–60	Fixed 2
+M_BB010_SWORD	4286	4175	callback	btl_attack	3	==	4302	4302	4288	Footwork followed by combo slash	Back step followed by crash
+M_BB010_SWORD	4608	4589	callback	rvg_short	3	==	4624	4624	4610	Footwork followed by combo slash	Back step followed by crash
+M_EX010	2120	2112	callback	idle	3	==	2135	2135	2122	Run ordinary idle motion and wait	Return early from idle
+M_EX010	2402	2394	callback	idle_time	3	==	2416	2416	2404	Range 15–45	Fixed 2
+M_EX010	4681	4589	callback	btl_short	3	==	4703	4703	4683	Queue step, claw and idle	Queue kick and idle
+M_EX020	2131	2123	callback	idle	3	==	2146	2146	2133	Run ordinary idle motion and wait	Return early from idle
+M_EX020	2413	2405	callback	idle_time	3	==	2427	2427	2415	Range 15–45	Fixed 2
+M_EX020	3923	3915	callback	battle_idle	3	==	3937	3937	3925	Range 60–90	Fixed 2
+M_EX020	4887	4816	callback	btl_attack	3	==	4903	4903	4889	Queue shadow circling on this path	Skip this movement choice
+M_EX020	4954	4816	callback	btl_attack	3	!=	4964	4956	4964	Start rear claw	Start shadow circling
+M_EX020	5077	4816	callback	btl_attack	3	==	5093	5093	5079	Queue shadow circling	Queue battle_idle
+M_EX020	5171	5112	callback	btl_short	3	==	5181	5181	5173	Queue shadow circling	Queue front claw
+M_EX050	532	516	subroutine		3	!=	549	534	549	Use ordinary angry-state check	Below 75% HP, set the one-time state, bind effects 12/13 and begin fighting at motion speed 1.2
+M_EX050	3035	3027	callback	idle	3	==	3050	3050	3037	Run ordinary idle motion and wait	Return early from idle
+M_EX050	3317	3309	callback	idle_time	3	==	3331	3331	3319	Range 15–45	Fixed 2
+M_EX060	5782	5774	callback	idle_time	3	==	5796	5796	5784	Range 120–180	Fixed 2
+M_EX110	4036	4028	callback	idle	3	==	4051	4051	4038	Run ordinary idle motion and wait	Return early from idle
+M_EX110	4318	4310	callback	idle_time	3	==	4332	4332	4320	Range 15–45	Fixed 2
+M_EX120	1735	1727	callback	idle	3	==	1750	1750	1737	Run ordinary idle motion and wait	Return early from idle
+M_EX120	2017	2009	callback	idle_time	3	==	2031	2031	2019	Range 15–45	Fixed 2
+M_EX120	3350	3336	callback	mode_normal	3	==	3371	3371	3352	Try a 50% random move before distance logic	Skip the initial random move roll
+M_EX130	4991	4983	callback	idle_time	3	==	5005	5005	4993	Range 60–90	Range 5–10
+M_EX200	2142	2134	callback	idle_time	3	==	2156	2156	2144	Range 15–45	Fixed 2
+M_EX200	3344	3334	callback	move_roll	3	==	3356	3356	3346	Range 30–150	Range 15–60
+M_EX200	3853	3845	callback	footwork_search1	3	==	3880	3880	3855	Play motion 232 and reset motion	Return early
+M_EX200	3889	3881	callback	footwork_search2	3	==	3916	3916	3891	Play motion 233 and reset motion	Return early
+M_EX210	4182	4141	callback	move_idle	3	==	4196	4196	4184	Range 90–210	Range 15–45
+M_EX420	2681	2673	callback	idle	3	==	2696	2696	2683	Run ordinary idle motion and wait	Return early from idle
+M_EX420	2963	2955	callback	idle_time	3	==	2977	2977	2965	Range 15–45	Fixed 2
+M_EX500	4392	4384	callback	idle_time	3	==	4406	4406	4394	Range 15–45	Fixed 2
+M_EX500	7148	7109	callback	btl_unhook	3	==	7279	7279	7150	Move back or process other movement and attack choices	Queue atk_large_a
+M_EX500	7448	7286	callback	btl_hook	3	==	7475	7475	7450	Queue a jump with a chance to change state	Queue atk_large_b
+M_EX510	2467	2459	callback	idle_time	3	==	2481	2481	2469	Range 15–45	Fixed 2
+M_EX510	4491	4466	callback	btl_attack	3	==	4501	4501	4493	Queue footwork	Queue atk_rush
+M_EX520	6181	6160	callback	idle_set	3	==	6195	6195	6183	Range 30–60	Fixed 2
+M_EX520	6515	6507	callback	btl_attack	3	==	6524	6524	6517	Select counter threshold 5, then move_hook and atk_hook	Select threshold 2, then the same move_hook and atk_hook
+M_EX530	2161	2153	callback	idle	3	==	2176	2176	2163	Run ordinary idle motion and wait	Return early from idle
+M_EX540	2987	2979	callback	idle	3	==	3002	3002	2989	Run ordinary idle motion and wait	Return early from idle
+M_EX540	3269	3261	callback	idle_time	3	==	3283	3283	3271	Range 15–45	Fixed 2
+M_EX540	5778	5770	callback	move_idle	3	==	5792	5792	5780	Range 60–90	Range 25–45
+M_EX540	6127	6063	callback	btl_attack	3	!=	6147	6129	6147	Return at this comparison	Start footwork, queue atk_uturn and idle
+M_EX540	6224	6160	callback	btl_short	3	!=	6232	6226	6232	Return at this comparison	Start atk_kirimomi
+M_EX550	5447	5430	callback	move_roll_b	3	==	5461	5461	5449	Range 30–80	Range 10–25
+M_EX560	2479	2471	callback	idle_time	3	==	2493	2493	2481	Range 15–45	Fixed 2
+M_EX560	4290	4183	callback	mode_normal	3	==	4308	4308	4292	Start idle_time or move_run on the surrounding path	Start footwork, queue atk_mine
+M_EX570	2949	2941	callback	idle_time	3	==	2963	2963	2951	Range 15–45	Fixed 2
+M_EX570	3614	3606	callback	think	3	==	3629	3629	3616	Invoke motion 152 helper	Return early
+M_EX570	3663	3630	callback	atk_kiri	3	==	3675	3675	3665	Wait for 90–120 time units	Skip recovery wait
+M_EX570	3717	3676	callback	move_kiri	3	==	3729	3729	3719	Wait for 90–120 time units	Skip recovery wait
+M_EX570	3802	3769	callback	atk_tuki	3	==	3814	3814	3804	Wait for 90–120 time units	Skip recovery wait
+M_EX570	3856	3815	callback	move_tuki	3	==	3868	3868	3858	Wait for 90–120 time units	Skip recovery wait
+M_EX570	3926	3885	callback	move_yarimawashi	3	==	3938	3938	3928	Wait for 90–120 time units	Skip recovery wait
+M_EX570	5975	5967	callback	idle	3	==	5998	5998	5977	Run the idle motion helper with a 15–30 range	Skip the idle helper
+M_EX570	6166	6109	callback	btl_normal	3	==	6176	6176	6168	Start side_totugeki	Start atk_bakushin
+M_EX570	6273	6109	callback	btl_normal	3	==	6283	6283	6275	Start side_totugeki	Start atk_charge_totugeki
+M_EX570	6308	6109	callback	btl_normal	3	==	6318	6318	6310	Start move_jump	Start jump_blast
+M_EX570	6355	6109	callback	btl_normal	3	!=	6376	6357	6376	Start move_totugeki	Check a 50% roll for atk_charge_totugeki
+M_EX570	6417	6109	callback	btl_normal	3	==	6427	6427	6419	Start move_jump	Start jump_blast
+M_EX570	6588	6448	callback	btl_hard	3	==	6598	6598	6590	Start move_jump	Start jump_blast
+M_EX570	6654	6448	callback	btl_hard	3	==	6664	6664	6656	Start move_jump	Start jump_blast
+M_EX580	2454	2446	callback	idle_time	3	==	2468	2468	2456	Range 15–45	Fixed 2
+M_EX580	3927	3869	callback	btl_normal	3	==	3973	3973	3929	Start landing and consider footwork or descent	Start retreat, queue approach and atk_kakku
+M_EX600_LC	12680	12674	subroutine		3	==	12689	12689	12682	Movement limit 18	Movement limit 30
+M_EX600_LC	12705	12699	subroutine		3	==	12719	12719	12707	Range 30–120	Range 30–60
+M_EX600_LC	12740	12734	subroutine		3	==	12754	12754	12742	Range 60–120	Range 30–60
+M_EX600_LC_CHG	3051	3045	subroutine		3	==	3060	3060	3053	Initialize work variable to 3	Initialize work variable to 3
+M_EX600_LC_CHG	5115	5107	callback	move_step	3	==	5129	5129	5117	Range 30–150	Fixed 20
+M_EX600_LC_CHG	5460	5452	callback	atk_charge	3	==	5469	5469	5462	Perform 3 charge repetitions	Perform 3 charge repetitions
+M_EX600_LC_GRD	3758	3752	subroutine		3	==	3767	3767	3760	Initialize work variable to 3	Initialize work variable to 3
+M_EX600_LC_GRD	5823	5815	callback	move_step	3	==	5837	5837	5825	Range 30–150	Fixed 20
+M_EX600_LC_GRD	6186	6178	callback	atk_charge	3	==	6195	6195	6188	Perform 3 charge repetitions	Perform 3 charge repetitions
+M_EX610	5327	5319	callback	idle_time	3	==	5341	5341	5329	Range 15–45	Fixed 2
+M_EX610	6495	6435	callback	move_slide	3	==	6509	6509	6497	Range 60–180	Range 20–60
+M_EX620	8396	8376	callback	idle_move	3	==	8408	8408	8398	Range 60–120	Range 15–45
+M_EX630	4001	3993	callback	move_step	3	==	4015	4015	4003	Range 30–150	Range 15–45
+M_EX630	5659	5651	callback	btl_long	3	!=	5672	5661	5672	Move toward target	20% chance of atk_ring
+M_EX640	3784	3730	callback	alg_normal	3	!=	3794	3786	3794	Queue move_back	Insert atk_fang before move_back
+M_EX640	3854	3730	callback	alg_normal	3	!=	3864	3856	3864	Queue move_roll	Insert atk_fang before move_roll
+M_EX650	4136	4128	callback	idle_time	3	==	4150	4150	4138	Range 15–45	Fixed 2
+M_EX650	5053	5039	callback	btl_attack	3	==	5074	5074	5055	20% chance of idle_time	50% chance of atk_handou
+M_EX650	5139	5106	callback	btl_short	3	==	5149	5149	5141	Queue move_random	Queue atk_handou
+M_EX670	7214	7206	callback	idle_time	3	==	7228	7228	7216	Range 30–75	Range 10–15
+M_EX680	7991	7983	callback	idle_time	3	==	8005	8005	7993	Range 15–45	Fixed 2
+M_EX690	4159	4139	callback	mode_normal	3	==	4169	4169	4161	Start move_away	Start atk_abare before disengaging
+M_EX690	4200	4139	callback	mode_normal	3	==	4210	4210	4202	Queue idle_prize	Queue move_away
+M_EX700	4587	4557	callback	mode_battle	3	!=	4600	4589	4600	Transition underground and move toward the target	Test a 50% chance of surface pursuit and a drill attack
+M_EX710	6405	6346	callback	btl_normal	3	==	6455	6455	6407	Idle and consider jumping or moving forward	Reposition and queue atk_revolve
+M_EX710	6492	6484	callback	btl_hard	3	!=	6615	6494	6615	Start atk_press	Choose between mow, press and repositioning according to range and RNG
+M_EX710	6551	6484	callback	btl_hard	3	==	6601	6601	6553	Idle and consider jumping or moving forward	Reposition and queue atk_revolve
+M_EX740	3851	3843	callback	idle_time	3	==	3865	3865	3853	Range 15–45	Fixed 2
+M_EX750	4658	4650	callback	idle_time	3	==	4672	4672	4660	Range 15–45	Fixed 2
+M_EX750	5069	5050	callback	btl_long	3	==	5079	5079	5071	Queue footwork	Queue atk_needle
+M_EX760	4102	4094	callback	idle_time	3	==	4116	4116	4104	Range 15–45	Fixed 2
+M_EX760	7628	7548	callback	mode_battle	3	!=	7638	7630	7638	Skip atk_turn	Start atk_turn
+M_EX760	7665	7548	callback	mode_battle	3	==	7675	7675	7667	Start jump	Start move_back, queue atk_jump
+M_EX770	5587	5579	callback	idle	3	==	5601	5601	5589	Range 15–60	Fixed 2
+M_EX770	7681	7618	callback	btl_normal	3	==	7711	7711	7683	Signal atk_s_shot_all and consider footwork	Start atk_b_shot
+M_EX790_CHRISTMAS	2986	2978	callback	idle_fix	3	==	3000	3000	2988	Range 30–40	Fixed 2
+M_EX790_CHRISTMAS	5158	5022	callback	mode_battle	3	==	5168	5168	5160	Queue far slanted jump	Queue forward jump followed by atk_pumpkin
+M_EX790_CHRISTMAS	5239	5022	callback	mode_battle	3	==	5249	5249	5241	Queue near slanted jump	Queue forward jump followed by atk_pumpkin
+M_EX790_HALLOWEEN	2748	2736	callback	idle_fix	3	==	2762	2762	2750	Range 30–40	Fixed 2
+M_EX790_HALLOWEEN	4471	4378	callback	mode_battle	3	==	4481	4481	4473	Queue footwork	Queue high_jump, atk_kick and footwork
+M_EX880	2556	2548	callback	idle_time	3	==	2570	2570	2558	Range 15–45	Fixed 2
+M_EX880	4527	4519	callback	idle_battle	3	==	4541	4541	4529	Range 30–90	Fixed 2
+M_EX880	4642	4617	callback	btl_short	3	==	4652	4652	4644	Queue idle_battle	Queue atk_dragoon_jump
+M_EX880	4706	4673	callback	btl_long	3	==	4716	4716	4708	Start move_target	Start atk_dragoon_jump
+M_EX890	5079	4947	callback	move_side	3	==	5086	5086	5081	Wait 60 time units	Return before the wait
+M_EX890	6562	6554	callback	idle_attack	3	==	6576	6576	6564	Range 60–120	Range 10–20
+M_EX890	6753	6720	callback	btl_attack	3	==	6763	6763	6755	Queue idle_attack	Queue atk_upper
+M_EX890	6864	6772	callback	btl_short	3	!=	6874	6866	6874	Return	Queue atk_upper
+M_EX900	3901	3893	callback	idle	3	==	3915	3915	3903	Range 30–45	Fixed 2
+M_EX900	7045	6918	callback	btl_attack	3	==	7063	7063	7047	Choose idle or footwork on the surrounding path	Queue atk_upper
+M_EX900	7169	7084	callback	btl_short	3	!=	7177	7171	7177	Return	Queue atk_under
+M_EX900	7233	7178	callback	btl_long	3	!=	7257	7235	7257	Return at this comparison	Queue another atk_jump
+M_EX910	4537	4529	callback	idle_time	3	==	4551	4551	4539	Range 15–45	Fixed 2
+M_EX910	7017	6990	callback	btl_attack	3	==	7046	7046	7019	Choose vertical or side attack	Start atk_swordplay
+M_EX910	7071	6990	callback	btl_attack	3	!=	7081	7073	7081	Queue backward warp	Queue warp toward target
+M_EX910	7136	7090	callback	btl_short	3	==	7166	7166	7138	Choose vertical and side attacks or a targeted warp and stab	Start atk_swordplay
+M_EX910	7191	7090	callback	btl_short	3	!=	7201	7193	7201	Queue backward warp	Queue warp toward target
+M_EX910	7229	7210	callback	btl_long	3	==	7233	7233	7231	Skip target warp	Queue target warp
+M_EX920	9034	9021	callback	move_round	3	==	9046	9046	9036	Range 90–180	Range 30–60
+M_EX920	10233	10126	callback	btl_short	3	!=	10243	10235	10243	Increment the counter without the extra shot	Queue atk_shot_b before continuing
+M_EX920	10312	10274	callback	btl_long	3	!=	10328	10314	10328	Return at this comparison	Start atk_shot_b
+M_EX930	2579	2571	callback	idle_time	3	==	2593	2593	2581	Range 15–45	Fixed 2
+M_EX930	3139	3111	callback	atk_force_dance_near	3	==	3148	3148	3141	Set approach timer to 80	Set approach timer to 60
+M_EX930	3683	3675	callback	move_side	3	==	3692	3692	3685	Pass 200 as side-movement parameter	Pass 150 as side-movement parameter
+M_EX930	4412	4404	callback	btl_attack	3	==	4433	4433	4414	A 50% roll can start a random spin	Start move_stop and queue atk_kick
+M_EX940	2818	2810	callback	idle	3	==	2833	2833	2820	Run ordinary idle motion and wait	Return early from idle
+M_EX940	3622	3602	callback	back_target	3	==	3634	3634	3624	Range 90–180	Range 20–60
+M_EX950	8549	8528	callback	idle	3	==	8563	8563	8551	Range 30–90	Fixed 2
+M_EX950	10728	10714	callback	btl_brush	3	==	10741	10741	10730	60% chance to queue atk_brush	Queue atk_brush
+M_EX950	10783	10750	callback	btl_card	3	==	10796	10796	10785	40% chance to queue atk_card	Queue atk_card
+M_EX960	3322	3259	callback	btl_short	3	!=	3332	3324	3332	Continue to movement choices	Start atk_shout_blade before movement choices
+M_EX960	3453	3415	callback	btl_long	3	!=	3463	3455	3463	Continue to movement choices	Start atk_shout_blade before movement choices
+M_EX990	108	100	subroutine		3	!=	137	110	137	Return	Start motion 140 at frame 228 and queue motion 0
+M_EX990	146	138	subroutine		3	!=	199	148	199	Return	Start motion 141 at frame 310 and queue motions 181, 182 and 0
+M_EX990	2132	2124	subroutine		3	!=	2141	2134	2141	Return	Disable collision group 5
+M_EX990	3377	3369	callback	idle_time	3	==	3391	3391	3379	Range 15–45	Fixed 2
+M_EX990	6145	6126	callback	btl_attack	3	==	6201	6201	6147	Start footwork and reach the step checks	Skip footwork and proceed to kick or claw
+M_EX990	6161	6126	callback	btl_attack	3	==	6201	6201	6163	Try conditional approach steps	Advance to the kick/claw roll
+M_EX990	6232	6126	callback	btl_attack	3	==	6304	6304	6234	Evaluate retreat distance and queue escapes or retreat movements	End the callback without retreat
+M_EX990	6336	6317	callback	btl_short	3	==	6392	6392	6338	Approach with a chance of footwork, step or idle	Queue move_step
+M_EX990	6470	6447	callback	btl_long	3	==	6480	6480	6472	Start jump	Start atk_walk
+M_EX990	6494	6447	callback	btl_long	3	==	6536	6536	6496	Check for footwork or idle	Clear queued actions and continue the long-range choice
+M_EX990	6567	6447	callback	btl_long	3	==	6577	6577	6569	Queue jump	Queue move_front followed by atk_kick
+P_EX020	26753	26747	subroutine		3	==	26834	26834	26755	Write 0 to the seven item command flags	Write 2 to the seven item command flags
+P_EX100	6497	6491	subroutine		3	==	6506	6506	6499	HP recovery multiplier 5 per counted ability	HP recovery multiplier 2 per counted ability
+P_EX100_BTLF	9405	9399	subroutine		3	==	9414	9414	9407	HP recovery multiplier 5 per counted ability	HP recovery multiplier 2 per counted ability
+P_EX100_MAGF	7367	7361	subroutine		3	==	7376	7376	7369	HP recovery multiplier 5 per counted ability	HP recovery multiplier 2 per counted ability
+P_EX100_ULTF	7476	7470	subroutine		3	==	7485	7485	7478	HP recovery multiplier 5 per counted ability	HP recovery multiplier 2 per counted ability
