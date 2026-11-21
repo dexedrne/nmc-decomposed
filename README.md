@@ -44,6 +44,12 @@ For a three-file OpenKH mod, run the build with `--subset data --preset nmc` and
 
 Join INVENTORY-52.tsv to docs/inventory/baseline.tsv by installed path to find each writer. Recipes live under patches/ by area. BAR member ordinals distinguish repeated names and shared ranges. A donor SHA-256 identifies content you must supply locally. The importer checks its source before extracting it. The builder checks the clean inputs and donor bytes again. For a synthetic format check run `PYTHONPATH=tools python3 -B -m unittest discover -s tests`. Run `python3 -B tools/check-export.py` against the clean source export before distribution. Keep work directories outside the export for this check.
 
+## more kingdom hearts stuff
+
+- [NMC Fixed](https://github.com/dexedrne/NMC-Fixed): the original mod with every fix and addition, for the Steam version through OpenKH
+- [Nobody May Cry: Recompiled](https://github.com/dexedrne/nmc-recomp): the game and the mod recompiled to run natively on iPhone, macOS and Linux
+- [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
+
 ## Credits and terms
 
 Project Nobody May Cry and its contributors created the mod. OpenKH Team and Contributors documented the formats and developed the patcher and EGS reader on which the package extractor is based. Kingdom Hearts assets belong to their respective rights holders. The original reconstruction tools and documentation are MIT licensed. See LICENSE and [upstream notices](docs/upstream.md).
