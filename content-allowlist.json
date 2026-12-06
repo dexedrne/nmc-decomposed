@@ -1,7 +1,7 @@
 {
   "INVENTORY-52.tsv": "43c9acaa3a0141a45d016119be5775c873a0e16f7539a88a46bfa00626c8eb61",
-  "LICENSE": "309ded7761310b12464e86bcc59264167163894821c03c6552a28c3ed1c53823",
-  "README.md": "e8ba261eb9396047cca12383d4033688154331d241defecc925f170f4f2aa131",
+  "LICENSE": "e8185f9fd8a64008996b8c0ac9f9826a62f4fe2e8f858c7405cdb74fd9fecd07",
+  "README.md": "e647c9a91492643fb4efd46e492a1142daf9852e0c5b032e131db11d6ab5ccd6",
   "config/double-enemy-exp.json": "c89fb69b92bb8749dd4e328cb00572f6d8b631adc20bd1e45cbff7147a451989",
   "config/first-rank-1100.json": "7dd2ae9d17e3d383f1ee5e81d4375d63f2c7d85a6b1ffa7d3cb1e3aca69a6d14",
   "config/nmc.json": "97e74ac3175052e50bd0095eb95bf84874630b4b2a90f6cab36bf833f0cf3de1",
@@ -16,7 +16,7 @@
   "docs/inventory/baseline.tsv": "b3883273fc305b5b5ee41fc1effbb78a46cac8033f6d00875ad4cfe2e0f32b9d",
   "docs/inventory/pins.json": "088ca8f478591e5a9ea375b26d719bee69eefc695335c5ac32f704d2792f4442",
   "docs/needed-names.txt": "67daf9f62bc4a704f3fd06fd2a29c2d40cbe728a6d8f5a5796341424cbb51ef4",
-  "docs/upstream.md": "02e4189099b29fab6b400a3d03c2b5fcf184bfb007139112301e09ffb69dc1de",
+  "docs/upstream.md": "5f7be8710d6e21c54c610783d65e7ef9999908caa53fb5a7f22a8ed44e4c6fa1",
   "patches/M_EX760_RAW.yml": "e96bf56616a8042aa9433ad948a3a0e992a730d85592a3f071443aedb97ac9ef",
   "patches/ai/00common.json": "936962547b1906b140076ab12e44bb73b0812e528cc1411f5eba6ee68b2f1412",
   "patches/ai/members-edits.json": "d8d5169e7a6e50c8929ceb8d283afd2e26586ac83c9bcb1acaed622940fc2fd4",
