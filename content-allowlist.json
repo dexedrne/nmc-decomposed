@@ -1,7 +1,7 @@
 {
   "INVENTORY-52.tsv": "43c9acaa3a0141a45d016119be5775c873a0e16f7539a88a46bfa00626c8eb61",
   "LICENSE": "e8185f9fd8a64008996b8c0ac9f9826a62f4fe2e8f858c7405cdb74fd9fecd07",
-  "README.md": "e647c9a91492643fb4efd46e492a1142daf9852e0c5b032e131db11d6ab5ccd6",
+  "README.md": "c627340fdb62e9089f21ca41e51ff72cfa5e26c8bdbda07f1005aef53b793468",
   "config/double-enemy-exp.json": "c89fb69b92bb8749dd4e328cb00572f6d8b631adc20bd1e45cbff7147a451989",
   "config/first-rank-1100.json": "7dd2ae9d17e3d383f1ee5e81d4375d63f2c7d85a6b1ffa7d3cb1e3aca69a6d14",
   "config/nmc.json": "97e74ac3175052e50bd0095eb95bf84874630b4b2a90f6cab36bf833f0cf3de1",
@@ -12,6 +12,7 @@
   "docs/ai/catalog-paths.tsv": "6c23132f0dd5d59d8af40f5ff364fd56e6ceab5a3dec37299fcdd3bb611296e6",
   "docs/ai/enemy-actors.tsv": "93a56a5f5a2bf9cb32684e5c6e16482fc166fddaaa726f6b8aa6bc5d9129f494",
   "docs/ai/enemy-branches.tsv": "e298146f2ad6b07f3e972cf1489b6e6d9b4f110dea2f8aed8909f5a6c3475116",
+  "docs/building.md": "e29f0b51db25781bdf382e7a898d43281d923a03ceba14365e26e3ec0a2ea431",
   "docs/configured-members.tsv": "ab607d4ddd390ffa9019001800bda0ea6993fe0580f731ea0b4b01aec6f591c3",
   "docs/inventory/baseline.tsv": "b3883273fc305b5b5ee41fc1effbb78a46cac8033f6d00875ad4cfe2e0f32b9d",
   "docs/inventory/pins.json": "088ca8f478591e5a9ea375b26d719bee69eefc695335c5ac32f704d2792f4442",

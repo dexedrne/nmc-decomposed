@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = 'content-allowlist.json'
-DIGEST = 'a5d0b32d3660a9a6abc8d1e958b35fd1e84d0f48d39f90c1b15721ce9441708d'
+DIGEST = '0c8bc5f9aec3bf336b6c33f28b8a48118c8357082079b19f24a3a02bb8a87b88'
 BAD = re.compile(
     r'(?i)(?:(?<![\w])[A-Z]:[\\/]|(?<![\w/])/(?:home|users|mnt|tmp|var|opt|usr/local)/|'
     r'data:[^\s,]+;base64,|(?:\\x[\da-f]{2}){12,}|(?:[\da-f]{2} ){16,}|'
