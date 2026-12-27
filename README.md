@@ -2,7 +2,7 @@
 
 Nobody May Cry (NMC) is a Kingdom Hearts II Final Mix mod in which you play as Roxas. This repo takes it apart: every change it makes is here as a readable patch, with tools that rebuild the whole mod from your own game. Use it to study NMC, change it or merge it with your own mod.
 
-There are no game or mod files in here. If you only want to play, get [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry) or [NMC Fixed](https://github.com/dexedrne/NMC-Fixed).
+There are no game or mod files in here. If you only want to play, get [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry).
 
 ## build
 
